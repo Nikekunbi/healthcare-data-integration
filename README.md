@@ -173,11 +173,9 @@ jupyter notebook notebooks/Healthcare_Data_Integration_and_Analysis.ipynb
 
 ## 📝 License
 
-This project was completed as part of the **Google/Coursera Foundations of Healthcare Data Analytics** certificate program. Data is AI-generated and intended for educational purposes only.
+This project was completed as part of the **Google/Coursera Foundations of Healthcare Data Analytics** certificate program.
 
 ---
 
 ## 👤 Author
-
-Healthcare Data Analyst Trainee  
-Coursera — Foundations of Healthcare Data Analytics
+Adenike
